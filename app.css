@@ -1,0 +1,21 @@
+/* 網頁外殼：版本切換條和兩種版面的舞臺。站內樣式在 bundle.css */
+:root{color-scheme:light}
+body{margin:0;background:var(--ash-50);color:var(--soot-900);font-family:var(--font-body);overflow-x:clip}
+.view-bar{display:flex;flex-wrap:wrap;justify-content:flex-end;background:var(--soot-800);padding:0 var(--space-4)}
+:where(.view-bar) > button{min-height:44px;padding:0 var(--space-4);border:0;background:none;color:var(--ash-400);font:700 14px var(--font-body);cursor:pointer}
+.view-bar > button:hover{color:var(--steam)}
+.view-bar > button[aria-pressed=true]{background:var(--steam);color:var(--soot-900)}
+.view-bar > button:focus-visible{outline:3px solid var(--ember-400);outline-offset:-4px}
+.boot{padding:var(--space-6) var(--space-4);font-size:16px}
+.gv-site{min-height:calc(100vh - 44px);display:flex;flex-direction:column}
+.gv-site main{flex:1}
+#season-slot{display:contents}
+.gv-season{margin-right:auto}
+@media (max-width:720px){.view-bar{padding:0 var(--space-2)}.view-bar > button{padding:0 var(--space-3)}}
+/* 大屏上選手機版：390px 寬，放在中間 */
+#stage.framed{background:var(--ash-200);padding:var(--space-5) 0;min-height:calc(100vh - 44px);box-sizing:border-box}
+#stage.framed #site{width:390px;margin:0 auto}
+#stage.framed .gv-site{min-height:780px}
+/* 寬屏：色塊鋪滿，內容不超過 1280px */
+@container gv (min-width:1392px){
+.gv-header,.gv-hero,.gv-next,.gv-sec:not(.gv-narrow),.gv-phead-top,.gv-strip-red,.gv-footer{padding-left:calc((100cqw - 1280px)/2);padding-right:calc((100cqw - 1280px)/2)}}
