@@ -124,7 +124,7 @@ function App({ start }) {
     try { await db.current.doc('games/' + game.key).delete(); } catch (e) { throw explain(e, '刪除'); }
   }
   const open = state === 'ready';   // 沒登入的訪客讀不到資料庫，只能觀看
-  const note = open ? '登錄的成績會儲存，登入後能開啟這個網頁的隊友都看得到。' : window.claude ? '球隊成員登入 Claude 後可以登錄成績。' : '成績來源：三聯盟合併成績。';
+  const note = open ? '登錄的成績會儲存，登入後能開啟這個網頁的隊友都看得到。' : window.claude ? '球隊成員登入 Claude 後可以登錄成績。' : '成績來源：三聯盟合併成績和社子島盃賽。';
   const bar = ReactDOM.createPortal(h(G.SeasonPicker, {
     seasons: years.map(y => ({ year: y, removable: !hasGames(y) })), value: year,
     onChange: pick, onCreate: open ? addSeason : null, onRemove: open ? removeSeason : null
