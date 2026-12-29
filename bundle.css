@@ -95,7 +95,9 @@ button.gv-card{position:relative;overflow:hidden;background:var(--steam);color:v
 .gv-strip dt{color:var(--rock-600)}
 .gv-strip-red{background:var(--lava-800);color:var(--steam);padding:var(--space-4) var(--space-6)}.gv-strip-red dt{color:var(--steam)}
 .gv-psplit{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:var(--space-6)}
-.gv-psplit>div>h2{margin-bottom:var(--space-4)}.gv-pit{margin-top:var(--space-6)}.gv-pit h2{margin-bottom:var(--space-4)}
+.gv-psplit>div>h2{margin-bottom:var(--space-4)}.gv-sec.gv-pit{padding-top:0}.gv-pit h2{margin-bottom:var(--space-4)}
+.gv-pitch thead th:not(.gv-sticky){height:44px;padding-right:14px;font-weight:400}
+.gv-pitch tfoot :is(th,td){height:52px;font-weight:800;border-bottom:0;border-top:2px solid var(--soot-900)}
 .gv-log li{display:grid;grid-template-columns:148px minmax(0,1fr) 150px;gap:var(--space-4);align-items:center;padding:var(--space-4) 0;border-top:1px solid var(--ash-200)}
 .gv-log-when,.gv-log-sum{display:flex;flex-direction:column}.gv-log .text-note{color:var(--rock-600)}.gv-log b{color:var(--soot-900)}
 .gv-trend{background:var(--steam);padding:44px var(--space-5) var(--space-3)}
